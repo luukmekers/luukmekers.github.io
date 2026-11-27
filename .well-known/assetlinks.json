@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.luukmekers.boerenbridge",
+      "sha256_cert_fingerprints": [
+        "3A:CB:25:85:B3:E9:98:0F:1C:64:24:7B:49:A2:1F:BE:B1:04:3C:BA:C2:13:2E:38:CB:4B:02:D2:21:F8:E3:86",
+        "VERVANG_MET_FINGERPRINT_UIT_PLAY_CONSOLE"
+      ]
+    }
+  }
+]
